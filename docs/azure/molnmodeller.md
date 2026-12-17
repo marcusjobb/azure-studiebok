@@ -64,7 +64,7 @@ Startups och konsultprojekt väljer nästan alltid PaaS — inte för att de int
 
 I lektion 1 fick ni frågan: en startup med 3 utvecklare, $500/mån i budget, 6 veckor till lansering — vilken Azure-tjänst?
 
-**Svaret: App Service (PaaS).**
+**Svaret: App Service (PaaS).** Hade ni gissat rätt? Och har ni ett annat svar med en bra motivering så ska ni absolut inte tänka att ni gjort fel.
 
 Motivationen är det som faktiskt räknas:
 - **$500/mån** → utesluter dyra komponenter som Application Gateway eller en premium-plan

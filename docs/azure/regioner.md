@@ -31,7 +31,7 @@ Att välja Azure-region känns ofta som att välja "det som ligger närmast". De
 - Färre tillgängliga tjänster (nyare region, mindre utbyggd)
 - Alla tjänster har inte zone-stöd i alla regioner, så kontrollera just era
 
-Den sista punkten är avgörande för nästa avsnitt.
+Kom ihåg den sista punkten, den är avgörande för nästa avsnitt.
 
 ---
 

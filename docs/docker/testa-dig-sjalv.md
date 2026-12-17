@@ -7,6 +7,8 @@ nav_order: 99
 
 # Testa dig själv — Docker
 
+Dags att testa vad som fastnat. Gissa hellre än att hoppa över.
+
 1. Vad händer med layer-cachen om du lägger `COPY . .` före `RUN dotnet restore` i din Dockerfile?
 
 <details markdown="block">

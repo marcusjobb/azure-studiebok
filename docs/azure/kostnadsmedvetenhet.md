@@ -35,7 +35,7 @@ Det första är vad nybörjare bygger. Det andra är vad ni ska lära er.
 
 En studerande satte upp ett Kubernetes-kluster för ett labbprojekt och glömde ta ner det över en helg.
 
-**Resultat: 50 000 kronor på två dagar.**
+**Resultat: 50 000 kronor på två dagar.** Aj.
 
 Ingenting stoppade det automatiskt. Azure skickade ingen varning i tid. Fakturan kom, och den var verklig.
 
@@ -71,7 +71,7 @@ Ett typiskt litet setup i North Europe:
 | Application Gateway (liten) | ~$140 |
 | **Totalt** | **~$219** |
 
-Lägg märke till vilken rad som dominerar: **Application Gateway**, inte App Service. Lastbalanserare och gateway-tjänster är notoriskt dyra jämfört med vad man intuitivt förväntar sig — och de är den rad som oftast glöms bort i en snabb budgetskiss.
+La ni märke till vilken rad som dominerar? **Application Gateway**, inte App Service. Lastbalanserare och gateway-tjänster är notoriskt dyra jämfört med vad man intuitivt förväntar sig — och de är den rad som oftast glöms bort i en snabb budgetskiss.
 
 ```mermaid
 pie title Månadskostnad ($219 totalt)

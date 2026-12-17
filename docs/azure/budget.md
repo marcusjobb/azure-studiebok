@@ -15,7 +15,7 @@ I lektion 1 hörde ni historien om 50 000 kronor på två dagar. Ingenting stopp
 
 ## Budget alerts — och varför de inte räcker
 
-Azure låter er sätta upp budget-alerts: "Skicka ett mail när vi nått 80% av månadsbudgeten." Det borde alltid finnas, för alla subscriptions. Men det är bara en notifiering — **Azure stoppar ingenting automatiskt.**
+Azure låter er sätta upp budget-alerts: "Skicka ett mail när vi nått 80% av månadsbudgeten." Det borde alltid finnas, för alla subscriptions. Men tänk på att det bara är en notifiering, **Azure stoppar ingenting automatiskt.**
 
 **Budget alert är inte ett säkerhetsnät. Det är en påminnelse.**
 
@@ -38,7 +38,7 @@ En enkel Runbook kan se ut så här:
 Get-AzVM -ResourceGroupName "rg-projekt-dev" | Stop-AzVM -Force
 ```
 
-Det kräver setup — men ni gör det en gång och sover sedan lugnt.
+Det kräver lite setup, men ni gör det en gång och sover sedan lugnt. Grymt värde för en eftermiddags pyssel.
 
 ```mermaid
 sequenceDiagram

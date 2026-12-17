@@ -131,4 +131,4 @@ Det sparar tid när du testar ett nytt API eller onboardar en kollega — de beh
 
 ## Sammanfattning
 
-Du stöter på Swashbuckle i äldre .NET-projekt — nu vet du hur det funkar. Setup är lite mer än Scalar, men principen är densamma: OpenAPI beskriver API:t, Swagger UI visar det. Spec-filen kan importeras i Postman och delas med konsumenter. För ny .NET 9-kod: välj Scalar. För legacy: lär dig läsa Swashbuckle-konfigurationen utan att bli förvirrad.
+Vad har vi lärt oss? Du stöter på Swashbuckle i äldre .NET-projekt, och nu vet du hur det funkar. Setup är lite mer än Scalar, men principen är densamma: OpenAPI beskriver API:t, Swagger UI visar det. Spec-filen kan importeras i Postman och delas med konsumenter. För ny .NET 9-kod: välj Scalar. För legacy: lär dig läsa Swashbuckle-konfigurationen utan att bli förvirrad.

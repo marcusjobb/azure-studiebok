@@ -9,7 +9,7 @@ nav_order: 1
 {: .important }
 **Det här är inte en kurs.** Det är ett uppslagsverk. Du förväntas inte läsa det från början till slut — du använder det när du glömt hur man kopplar en Managed Identity, när du undrar vad skillnaden är mellan ACI och AKS, eller när du ska sätta upp en pipeline och inte minns exakt syntaxen.
 
-Hitta det du söker, förstå det, gå tillbaka till portalen.
+Hitta det du söker, förstå det, gå tillbaka till portalen. Och har du glömt något du redan lärt dig? Välkommen till klubben, det är därför boken finns.
 
 ---
 

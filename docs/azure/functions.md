@@ -9,7 +9,7 @@ nav_order: 7
 
 > Läsmaterial för lektion 3, vecka 34. Läs efter tisdagens tredje pass.
 
-Att skala en tjänst kan göras på två fundamentalt olika sätt, och Functions är en tjänstemodell som skalar annorlunda än båda.
+Kön till kassan växer. Ställer ni in en snabbare kassörska, eller öppnar ni en kassa till? Så är det med skalning: två fundamentalt olika sätt, och Functions är en tjänstemodell som skalar annorlunda än båda.
 
 ---
 

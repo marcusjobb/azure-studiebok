@@ -9,6 +9,8 @@ has_children: true
 
 Kubernetes (K8s) är ett system för att köra och skala containeriserade applikationer. Azure erbjuder det som en managad tjänst — Azure Kubernetes Service (AKS).
 
+Namnet är grekiska för rorsman, och det stämmer bra: någon håller i rodret medan ni sover.
+
 ## I det här kapitlet
 
 - Grundbegrepp: Pod, Node, Cluster, Namespace

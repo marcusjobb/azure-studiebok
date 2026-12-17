@@ -9,6 +9,8 @@ has_children: true
 
 Containers är grunden för modern molndrift. Docker låter dig paketera en applikation med allt den behöver — runtime, bibliotek, konfiguration — i en portabel enhet som körs likadant oavsett miljö.
 
+"Det fungerar på min dator!" Bra, då packar vi ner din dator i en låda och skickar med den. Nästan så.
+
 ## I det här kapitlet
 
 - Vad är en container och varför?

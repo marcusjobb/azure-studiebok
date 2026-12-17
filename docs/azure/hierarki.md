@@ -55,13 +55,13 @@ graph TD
 
 ## Hur proffs strukturerar resource groups
 
-Nybörjarmisstaget är en enda grupp för allt:
+Nybörjarmisstaget, som vi alla förstår frestelsen i, är en enda grupp för allt:
 
 ```
 rg-allt
 ```
 
-Problemet blir tydligt första gången någon behöver ta bort dev-miljön och av misstag raderar hela subscriptionens innehåll — inklusive produktion.
+Problemet blir tydligt första gången någon behöver ta bort dev-miljön och av misstag raderar hela subscriptionens innehåll, inklusive produktion. Yoda here is not.
 
 Den robusta strukturen är en grupp per miljö, plus en grupp för det som delas:
 

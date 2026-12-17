@@ -17,7 +17,7 @@ Ni vet vad en container är och hur Docker fungerar grundläggande. Det här mat
 
 En Docker-image byggs lager för lager. Varje rad i Dockerfile är ett lager. Docker cachar varje lager — men om ett lager ändras, ogiltigförklaras **alla lager efter det**.
 
-Det är avgörande för byggtider.
+Det är avgörande för byggtider, och här går många på en riktig mina.
 
 **Dålig ordning:**
 ```dockerfile
@@ -57,7 +57,7 @@ obj/
 .vs/
 ```
 
-**Viktigast av allt:** `.env`-filer kan aldrig råka hamna i imagen. En `.env` med databas-credentials som läcker via Docker Hub är ett välkänt säkerhetsproblem.
+**Viktigast av allt:** se till att `.env`-filer aldrig kan råka hamna i imagen. En `.env` med databas-credentials som läcker via Docker Hub är ett välkänt säkerhetsproblem.
 
 Skapa alltid `.dockerignore` i samma steg som `Dockerfile`.
 

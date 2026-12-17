@@ -7,6 +7,8 @@ has_children: false
 
 # Ordlista
 
+Stötte ni på ett ord som lät påhittat? Molnet har gott om sådana, här är de översatta.
+
 Termer och begrepp inom moln, containers och DevOps.
 
 | Term | Förklaring |

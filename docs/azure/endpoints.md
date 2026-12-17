@@ -11,6 +11,8 @@ nav_order: 12
 
 ---
 
+Hur gömmer man en databas? Man låser inte bara dörren, man tar bort den.
+
 ## Private Endpoints — det moderna sättet
 
 Istället för att öppna portar i en NSG mot internet och lita på brandväggsregler, kan en Azure-tjänst (SQL, Storage, Key Vault) få en **privat IP-adress** direkt i ert VNet via en Private Endpoint.
@@ -47,7 +49,7 @@ För ny infrastruktur är Private Endpoints förstahandsvalet - mer säkert och 
 
 ## NSG-debugging med Network Watcher
 
-När NSG-regler orsakar oväntade problem (appen kan plötsligt inte nå databasen) är gissningsdebugging tidsödande. Network Watcher ger ett direkt svar:
+Appen kan plötsligt inte nå databasen. Vad gör vi nu? Att gissa sig fram bland NSG-regler är tidsödande, Network Watcher ger ett direkt svar:
 
 ```bash
 az network watcher test-connectivity \

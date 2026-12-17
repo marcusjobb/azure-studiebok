@@ -13,6 +13,8 @@ I vecka 34 nämndes Managed Identity som konceptet bakom att slippa hårdkodade 
 
 ---
 
+Vi börjar lätt: ett kommando i taget, så är det klart innan kaffet kallnat.
+
 ## Steg 1: Aktivera Managed Identity på resursen
 
 ```bash
@@ -46,7 +48,7 @@ var client = new SecretClient(
     new DefaultAzureCredential());
 ```
 
-`DefaultAzureCredential` känner automatiskt av att koden körs i Azure och använder resursens Managed Identity för autentisering - ingen ytterligare konfiguration krävs i koden själv.
+`DefaultAzureCredential` känner automatiskt av att koden körs i Azure och använder resursens Managed Identity för autentisering, ingen ytterligare konfiguration krävs i koden själv. Visst är det smidigt?
 
 ```mermaid
 sequenceDiagram

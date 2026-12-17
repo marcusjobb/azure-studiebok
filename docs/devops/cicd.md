@@ -17,7 +17,7 @@ nav_order: 1
 Kod → ZIP:a → FTP till server → be att det funkar → hoppas
 ```
 
-Det är inte ett flöde. Det är ett lotteri. Och när något går fel vet ingen exakt vad som hände eller varför.
+Det är inte ett flöde. Det är ett lotteri, med dålig vinstchans. Och när något går fel vet ingen exakt vad som hände eller varför.
 
 **CI/CD** ersätter det med ett deterministiskt, automatiskt flöde.
 

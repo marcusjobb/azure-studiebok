@@ -7,6 +7,8 @@ nav_order: 99
 
 # Testa dig själv — DevOps & CI/CD
 
+Svara först, kika sen. Det är inget prov, bara du och frågorna.
+
 1. Vad är skillnaden mellan Continuous Delivery och Continuous Deployment?
 
 <details markdown="block">

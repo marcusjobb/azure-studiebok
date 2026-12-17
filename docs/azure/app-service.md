@@ -13,6 +13,8 @@ App Service och App Service Plan är två olika resurser, och att blanda ihop de
 
 ---
 
+Tänk er en lägenhet och möblerna i den. Hyran betalar ni för lägenheten, inte för soffan.
+
 ## App Service vs App Service Plan
 
 **App Service Plan** är de underliggande beräkningsresurserna (i praktiken VM:er som Azure hanterar åt er). Det är här kostnaden faktiskt uppstår.
@@ -61,7 +63,7 @@ sequenceDiagram
     User->>Prod: Fortsätter nå appen utan avbrott
 ```
 
-Om något visar sig vara fel efter swappen kan ni swappa tillbaka - det tar sekunder, inte de minuter (eller timmar) en manuell rollback ofta kräver.
+Och om något visar sig vara fel efter swappen? Oh Noes!.. lugnt, ni swappar tillbaka. Det tar sekunder, inte de minuter (eller timmar) en manuell rollback ofta kräver.
 
 ---
 

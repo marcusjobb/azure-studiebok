@@ -13,6 +13,8 @@ Network Security Groups (NSG) filtrerar trafik in och ut ur ett subnet eller en 
 
 ---
 
+Tänk er en dörrvakt med en lista som läses uppifrån och ner. Vid första träffen slutar vakten läsa.
+
 ## Prioritetsordningen
 
 ```
@@ -52,7 +54,7 @@ flowchart TD
 
 Tre regler: Allow SSH (prioritet 100), Deny allt från Internet (prioritet 150), Allow HTTPS (prioritet 200).
 
-HTTPS-trafik nekas - trots att en Allow-regel för HTTPS finns - eftersom Deny-regeln (150) har lägre prioritetsnummer och matchar trafiken innan Allow-regeln (200) ens utvärderas.
+Vad händer med HTTPS? Den nekas, trots att en Allow-regel för HTTPS finns, eftersom Deny-regeln (150) har lägre prioritetsnummer och matchar trafiken innan Allow-regeln (200) ens utvärderas. Lurigt, eller hur?
 
 ---
 

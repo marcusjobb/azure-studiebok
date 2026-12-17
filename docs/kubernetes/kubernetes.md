@@ -9,7 +9,7 @@ nav_order: 1
 
 > Läsmaterial för vecka 37. Läs detta efter tisdagens föreläsning.
 
-Kubernetes är komplext. Det här materialet fokuserar på det som faktiskt behövs för att deploya och köra en app — inte hela Kubernetes-universumet. Läs det noggrant, prova kommandona, och använd `kubectl explain [resurs]` när ni undrar vad något fält gör.
+Kubernetes är komplext, det tänker vi inte låtsas något annat om. Men vi tar en bit i taget. Det här materialet fokuserar på det som faktiskt behövs för att deploya och köra en app, inte hela Kubernetes-universumet. Läs det noggrant, prova kommandona, och använd `kubectl explain [resurs]` när ni undrar vad något fält gör.
 
 ---
 
@@ -296,7 +296,7 @@ Kubernetes rolling update-strategi (default):
 
 ## Troubleshooting
 
-Det tre vanligaste problemen och hur ni löser dem:
+Oh Noes!.. lugnt, det löser vi. De tre vanligaste problemen och hur ni löser dem:
 
 ### Pod fastnar i `Pending`
 

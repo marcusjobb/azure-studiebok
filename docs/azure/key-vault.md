@@ -13,6 +13,8 @@ Key Vault är Azures centrala tjänst för att lagra hemligheter säkert - men v
 
 ---
 
+Ett kassaskåp är bara så säkert som listan på vem som har nyckeln. Vi tittar på båda.
+
 ## Vad som lagras i Key Vault
 
 | Typ | Exempel | Rotera hur ofta |
@@ -21,7 +23,7 @@ Key Vault är Azures centrala tjänst för att lagra hemligheter säkert - men v
 | **Key** | Krypteringsnyckel för databas | Automatisk rotation möjlig |
 | **Certificate** | TLS-certifikat | Azure hanterar förnyelse |
 
-Key Vault håller versionshistorik över alla ändringar. Roterar ni en secret finns den gamla versionen fortfarande kvar (men kan inaktiveras om den inte längre ska vara giltig). Att sätta en expiry date på secrets minskar risken att glömma rotation helt.
+Key Vault håller versionshistorik över alla ändringar. Roterar ni en secret finns den gamla versionen fortfarande kvar (men kan inaktiveras om den inte längre ska vara giltig). Glöm inte att sätta en expiry date på era secrets, det minskar risken att rotationen glöms bort helt.
 
 ---
 

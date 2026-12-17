@@ -13,6 +13,8 @@ Två separata ämnen som delar samma underliggande princip: bygg in skyddet frå
 
 ---
 
+Framtida ni kommer att ha glömt. Det är helt normalt, så vi låter systemet komma ihåg i stället.
+
 ## Lifecycle policy — automatisera tiering
 
 En lifecycle policy flyttar automatiskt blobar mellan tiers baserat på ålder, istället för att någon manuellt behöver göra det.

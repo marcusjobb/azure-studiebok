@@ -11,6 +11,8 @@ nav_order: 2
 
 ---
 
+Vi börjar i portalen, där ni redan känner er hemma, och slutar med att skriva infrastrukturen som text.
+
 ## Del 1: Infrastructure as Code
 
 ### Problemet med att klicka i portalen

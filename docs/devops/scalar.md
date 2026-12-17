@@ -7,6 +7,8 @@ nav_order: 20
 
 # Scalar och OpenAPI
 
+Har någon någonsin skickat er ett API och sagt "det är självförklarande"? Just det.
+
 När du bygger ett API behöver någon annan veta hur man använder det. Vilka endpoints finns? Vad returnerar de? Vad händer om ett värde saknas? Utan dokumentation uppstår frågor, långa Slack-trådar och misstag. OpenAPI och Scalar löser det — automatiskt och interaktivt.
 
 ## Vad är OpenAPI?

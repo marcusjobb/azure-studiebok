@@ -11,7 +11,7 @@ nav_order: 30
 
 Du konfigurerar VNet, NSG, storage account och App Service i Azure-portalen. Det tar timmar. Nästa vecka ska du sätta upp samma sak i en annan region — och du har bara skärmbilder att gå på.
 
-Det är click-ops. Det skalar inte, det går inte att automatisera och det är omöjligt att verifiera.
+Det är click-ops. Det skalar inte, det går inte att automatisera och det är omöjligt att verifiera. Vi har alla klickat oss dit, nu klickar vi oss därifrån.
 
 Infrastructure as Code (IaC) löser det: du beskriver infrastrukturen i en textfil, versionshanterar den i git och reproducerar exakt samma miljö varje gång.
 

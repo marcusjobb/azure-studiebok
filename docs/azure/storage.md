@@ -15,7 +15,7 @@ Ni vet redan vad hot, cool och archive tiers är. Det här materialet handlar om
 
 ## Egress - samma princip, ny tjänst
 
-Att hämta data ut från Azure (egress) kostar pengar. Att ladda upp data är gratis. Det är samma asymmetri ni lärde er om i vecka 33, bara applicerad på Blob Storage specifikt.
+Att hämta data ut från Azure (egress) kostar pengar. Att ladda upp data är gratis, lite som en parkering som är gratis att köra in i men inte ut ur. Det är samma asymmetri ni lärde er om i vecka 33, bara applicerad på Blob Storage specifikt.
 
 En app som serverar bilder direkt från en Blob Storage-container betalar för varje enskild hämtning - vilket kan bli en betydande kostnad för en tjänst med hög trafik.
 

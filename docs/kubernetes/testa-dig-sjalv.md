@@ -7,6 +7,8 @@ nav_order: 99
 
 # Testa dig själv — Kubernetes
 
+Kubernetes är mycket på en gång, så det är helt okej att inte kunna allt första varvet.
+
 1. Vad menas med att Kubernetes arbetar med "önskat tillstånd" — och vad är en reconciliation loop?
 
 <details markdown="block">

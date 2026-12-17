@@ -24,7 +24,7 @@ graph LR
     Internet -.->|hittar direkt| DB
 ```
 
-Databasen har en publik endpoint, och connection string ligger hårdkodad i `appsettings.json`. Appen fungerar perfekt - tills någon hittar databasens publika adress och försöker logga in mot den direkt.
+Databasen har en publik endpoint, och connection string ligger hårdkodad i `appsettings.json`. Appen fungerar perfekt… tills någon hittar databasens publika adress och försöker logga in mot den direkt.
 
 Målet för den här veckan: ingen publik åtkomst till databas eller interna tjänster, och inga credentials i koden överhuvudtaget.
 

@@ -7,6 +7,8 @@ nav_order: 99
 
 # Testa dig själv — Azure
 
+Testa gärna att svara högt för dig själv innan du öppnar svaret. Blir det fel? Bra, då har du hittat något att läsa på.
+
 1. En studerande glömmer ta ned sitt Kubernetes-kluster över en helg. Vad händer med kostnaden — och varför?
 
 <details markdown="block">
