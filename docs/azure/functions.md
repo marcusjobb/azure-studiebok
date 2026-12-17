@@ -53,7 +53,7 @@ En Function har **ingen state** mellan körningar - varje exekvering är isolera
 
 **Cold start** innebär att om funktionen inte körts på ett tag tar första körningen längre tid, eftersom Azure måste allokera resurser innan koden kan börja exekvera.
 
-**Timeout** är som standard 5 minuter, med ett max på 60 minuter på Consumption-planen.
+**Timeout** är som standard 5 minuter, med ett max på 10 minuter på Consumption-planen.
 
 ### När passar Functions?
 
